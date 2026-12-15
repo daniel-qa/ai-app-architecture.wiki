@@ -2,6 +2,6 @@
 
 * 概念
 
-* TERM
+* [TERM](https://github.com/daniel-qa/ai-app-architecture/wiki/TERM)
 
 * [Reference](https://github.com/daniel-qa/ai-app-architecture/wiki/Reference)
